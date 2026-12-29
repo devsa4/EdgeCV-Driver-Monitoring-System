@@ -13,3 +13,4 @@ o	Computes the EAR based on eye landmarks to detect drowsiness patterns.
 3.	Drowsiness Alert Mechanism
 o	If EAR falls below the threshold (0.25) for few seconds, an audio alert is triggered using winsound.
 o	Real-time feedback is displayed on-screen with status updates..
+thankyou
